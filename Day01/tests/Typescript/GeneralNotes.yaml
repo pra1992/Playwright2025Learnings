@@ -1,0 +1,14 @@
+Typescript:
+Superscript of Javascript
+static typing
+
+tsc--> convert .ts to js, then we can run Js file
+tsc <space> <filename>
+
+Global installtion--> npm install -g typescript
+
+Local intsallation--> npm install typescript --save --dev
+
+To check the version--> tsc --version
+
+
