@@ -40,8 +40,8 @@ enum BrowserStatus {
     Incognito,
     SameTab,
     Crash = `Crashed`,
-    Close = 0,
-    any
+    Close =`abort`,
+    any=`refresh`
 }
 
 function invokeBrowser(browserState: BrowserStatus): string {

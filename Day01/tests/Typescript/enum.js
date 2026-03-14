@@ -32,8 +32,8 @@ var BrowserStatus;
     BrowserStatus[BrowserStatus["Incognito"] = 1] = "Incognito";
     BrowserStatus[BrowserStatus["SameTab"] = 2] = "SameTab";
     BrowserStatus["Crash"] = "Crashed";
-    BrowserStatus[BrowserStatus["Close"] = 0] = "Close";
-    BrowserStatus[BrowserStatus["any"] = 1] = "any";
+    BrowserStatus["Close"] = "abort";
+    BrowserStatus["any"] = "refresh";
 })(BrowserStatus || (BrowserStatus = {}));
 function invokeBrowser(browserState) {
     return "Browser state is ".concat(browserState);
